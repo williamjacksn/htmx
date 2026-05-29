@@ -1,0 +1,9 @@
+services:
+  build:
+    command:
+      - build
+    image: ghcr.io/getzola/zola:v0.19.1
+    init: true
+    volumes:
+      - ./:/work
+    working_dir: /work
